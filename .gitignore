@@ -1,0 +1,56 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Local processing data and generated outputs
+/uploads/
+/extracted_audio/
+/jobs/
+/kannada_audio/
+/transcripts/
+/translations/
+/subtitles/
+/output/
+/logs/
+/backups/
+
+# Downloaded model and runtime caches
+/models/
+/hf_cache/
+/.cache/
+/.huggingface/
+**/node_modules/
+
+# Separate old project snapshot and nested third-party checkout.
+# Install the optional bgutil helper locally as described in README.md.
+/github_reference/
+/bgutil-ytdlp-pot-provider/
+
+# Local editor and operating-system files
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Root-level backup/diagnostic artifacts
+/app_backup_before_timing_fix.py
+/check_audio.py
+/tts_test.mp3
+
+# Temporary files
+*.tmp
+*.part
+
+# Old backup files
+module3_translation/*backup*.py
+module3_translation/translate_old.py
+module4_dubbing/*backup*.py
